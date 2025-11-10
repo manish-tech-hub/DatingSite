@@ -1,0 +1,85 @@
+/* Default arrows */
+.slick-prev,
+.slick-next {
+  top: 108% !important;       /* vertically center */
+  transform: translateY(-50%);
+  z-index: 10;
+}
+
+/* Arrow colors */
+.slick-next::before,
+.slick-prev::before {
+  color: #ef4444;
+  font-size: 22px;
+  opacity: 1;
+}
+
+/* Default desktop spacing */
+.slick-prev { left: 490px !important; }
+.slick-next { right: 490px !important; }
+
+/* Dots default */
+.slick-dots {
+  bottom: -40px !important;
+}
+
+/* Large screens ≥ 1024px */
+@media (max-width: 1024px) {
+  .slick-prev { left: 350px !important; }
+  .slick-next { right: 350px !important; }
+}
+
+@media (max-width: 940px) {
+  .slick-prev { left: 290px !important; top: 110% !important; }
+  .slick-next { right: 300px !important; top:109% !important;}
+  .slick-next::before,
+  .slick-prev::before { font-size: 20px;  }
+}
+/* Medium screens ≥ 820px */
+@media (max-width: 820px) {
+  .slick-prev { left: 298px !important; top: 110% !important; }
+  .slick-next { right: 300px !important; top:109% !important;}
+  .slick-next::before,
+  .slick-prev::before { font-size: 20px;  }
+}
+@media (max-width: 768px) {
+  .slick-prev { left: 220px !important; }
+  .slick-next { right: 220px !important; }
+  .slick-next::before,
+  .slick-prev::before { font-size: 18px; }
+  .slick-dots { bottom: -35px !important; }
+}
+/* Tablets ≥ 640px */
+@media (max-width: 640px) {
+  .slick-prev { left: 30px !important; }
+  .slick-next { right: 30px !important; }
+  .slick-next::before,
+  .slick-prev::before { font-size: 18px; }
+  .slick-dots { bottom: -35px !important; }
+
+  @media (max-width: 570px) {
+  .slick-prev { left: 90px !important; top:113% !important;}
+  .slick-next { right: 90px !important;top:113% !important; }
+  .slick-next::before,
+  .slick-prev::before { font-size: 18px; }
+  .slick-dots { bottom: -35px !important; }
+}
+}
+
+/* Small phones ≥ 480px */
+@media (max-width: 480px) {
+  .slick-prev { left: 70px !important; top:113% !important; }
+  .slick-next { right: 70px !important; top:112% !important; }
+  .slick-next::before,
+  .slick-prev::before { font-size: 16px; }
+  .slick-dots { bottom: -30px !important; }
+}
+
+/* Extra small phones ≥ 320px */
+@media (max-width: 390px) {
+  .slick-prev { left: 50px !important; top:113% !important; }
+  .slick-next { right: 50px !important; top:112% !important; }
+  .slick-next::before,
+  .slick-prev::before { font-size: 14px; }
+  .slick-dots { bottom: -28px !important; }
+}
